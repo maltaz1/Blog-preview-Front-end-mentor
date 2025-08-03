@@ -1,0 +1,83 @@
+main {
+    font-family: Figtree, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #F4D04E;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 384px;
+    height: 522px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.imagem {
+    align-self: center;
+    width: 336px;
+    height: 200px;
+    margin: 24px;
+}
+
+.imagem img {
+    border-radius: 10px;
+}
+
+.learning {
+    background-color: #F4D04E;
+    width: 82px;
+    height: 29px;
+    border-radius: 4px;
+    margin: 0 24px 12px 24px;
+    font-weight: 800;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.learning p {
+    margin: 0;
+}
+
+.data {
+    margin: 6px 6px 6px 24px;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+.infos h2 {
+    margin: 12px 12px 12px 24px;
+    font-weight: 800;
+}
+
+.infos h2:hover {
+    cursor: pointer;
+    color: #F4D04E;
+    transition: 0.2s;
+}
+
+.infos p {
+    margin: 0 24px 24px 24px;
+    color: #6B6B6B;
+}
+
+.avatar {
+    display: flex;
+    margin: 12px 0 0 24px;
+    align-items: center;
+}
+
+.avatar img {
+   width: 32px;
+   height: 32px; 
+}
+
+.avatar p {
+    margin-left: 12px;
+    font-weight: 800;
+}
